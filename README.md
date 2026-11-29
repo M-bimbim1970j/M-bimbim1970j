@@ -7,7 +7,8 @@
 
             (｡•̀ᴗ•́｡): 𝓬𝓾𝓽𝓮 𝔁𝓲𝓾.
 
-<img width="500" height="268" alt="1000023914" src="https://github.com/user-attachments/assets/ef5c7bb2-8bc4-4676-96cd-79f307674da0" />
+<img width="587" height="312" alt="1000024009" src="https://github.com/user-attachments/assets/a836d15d-6e49-43e3-bd1d-f94eefba9f73" />
+
 
  ⋅˚₊‧ miew miew : ´꒳`
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀··──────── ꒰ঌ·✦·໒꒱ ────────··
