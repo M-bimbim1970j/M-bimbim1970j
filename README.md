@@ -3,7 +3,7 @@
 </p>
 
 
-    : ![ଳ₊˚⋅](https://img.shields.io/badge/ଳ₊˚⋅-3,667-b0d8ce)   .ᐟ
+    : ![ଳ₊˚⋅](https://img.shields.io/badge/ଳ₊˚⋅-3,667-d8f7f1)   .ᐟ
 
             (｡•̀ᴗ•́｡): 𝓬𝓾𝓽𝓮 𝔁𝓲𝓾.
 
